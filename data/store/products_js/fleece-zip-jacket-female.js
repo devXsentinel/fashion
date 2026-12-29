@@ -43,7 +43,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934",
+        "src": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934",
         "variant_ids": [
           51823148433575,
           51823148466343,
@@ -72,7 +72,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934"
+          "src": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934"
         }
       },
       "quantity_rule": {
@@ -102,7 +102,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934",
+        "src": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934",
         "variant_ids": [
           51823148433575,
           51823148466343,
@@ -131,7 +131,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934"
+          "src": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934"
         }
       },
       "quantity_rule": {
@@ -161,7 +161,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934",
+        "src": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934",
         "variant_ids": [
           51823148433575,
           51823148466343,
@@ -190,7 +190,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934"
+          "src": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934"
         }
       },
       "quantity_rule": {
@@ -220,7 +220,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934",
+        "src": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934",
         "variant_ids": [
           51823148433575,
           51823148466343,
@@ -249,7 +249,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934"
+          "src": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934"
         }
       },
       "quantity_rule": {
@@ -279,7 +279,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934",
+        "src": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934",
         "variant_ids": [
           51823148433575,
           51823148466343,
@@ -308,7 +308,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934"
+          "src": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934"
         }
       },
       "quantity_rule": {
@@ -338,7 +338,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933",
+        "src": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933",
         "variant_ids": [
           51826591334567,
           51826591367335,
@@ -367,7 +367,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933"
+          "src": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933"
         }
       },
       "quantity_rule": {
@@ -397,7 +397,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933",
+        "src": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933",
         "variant_ids": [
           51826591334567,
           51826591367335,
@@ -426,7 +426,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933"
+          "src": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933"
         }
       },
       "quantity_rule": {
@@ -456,7 +456,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933",
+        "src": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933",
         "variant_ids": [
           51826591334567,
           51826591367335,
@@ -485,7 +485,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933"
+          "src": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933"
         }
       },
       "quantity_rule": {
@@ -515,7 +515,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933",
+        "src": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933",
         "variant_ids": [
           51826591334567,
           51826591367335,
@@ -544,7 +544,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933"
+          "src": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933"
         }
       },
       "quantity_rule": {
@@ -574,7 +574,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933",
+        "src": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933",
         "variant_ids": [
           51826591334567,
           51826591367335,
@@ -603,7 +603,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933"
+          "src": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933"
         }
       },
       "quantity_rule": {
@@ -617,18 +617,18 @@
     }
   ],
   "images": [
-    "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_pack_1_74bba55c-1b50-4ff4-846e-7004090ccbed.jpg?v=1794136934",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_2_61cbb5e1-092f-4274-a7b7-1169f5c0cef6.jpg?v=1794136933",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_4_66a0b6c4-6bca-4b81-aced-46b279b51cb9.jpg?v=1794136936",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_pack_1_ff0fcfbc-c2fe-4516-aa49-49d1c46a7963.png?v=1794136935",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_pack_1_c338bfcd-71de-4a7f-bb23-6a79d6ace0c2.jpg?v=1794136934",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_women_2_997265a8-b7c1-4fb0-8a88-b3757dc4db7a.jpg?v=1794136934",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_women_4_66d52c46-d7a3-47ca-a8a7-6ecbc934c375.jpg?v=1794136934",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_pack_1_0b4b82eb-99c3-4dfb-bac9-6e3e7dca05a8.png?v=1794136938"
+    "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933",
+    "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_pack_1_74bba55c-1b50-4ff4-846e-7004090ccbed.jpg?v=1794136934",
+    "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_2_61cbb5e1-092f-4274-a7b7-1169f5c0cef6.jpg?v=1794136933",
+    "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_4_66a0b6c4-6bca-4b81-aced-46b279b51cb9.jpg?v=1794136936",
+    "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_pack_1_ff0fcfbc-c2fe-4516-aa49-49d1c46a7963.png?v=1794136935",
+    "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934",
+    "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_pack_1_c338bfcd-71de-4a7f-bb23-6a79d6ace0c2.jpg?v=1794136934",
+    "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_2_997265a8-b7c1-4fb0-8a88-b3757dc4db7a.jpg?v=1794136934",
+    "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_4_66d52c46-d7a3-47ca-a8a7-6ecbc934c375.jpg?v=1794136934",
+    "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_pack_1_0b4b82eb-99c3-4dfb-bac9-6e3e7dca05a8.png?v=1794136938"
   ],
-  "featured_image": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933",
+  "featured_image": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933",
   "options": [
     {
       "name": "Color",
@@ -660,12 +660,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933"
+        "src": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933",
+      "src": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933",
       "width": 1900
     },
     {
@@ -676,12 +676,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_pack_1_74bba55c-1b50-4ff4-846e-7004090ccbed.jpg?v=1794136934"
+        "src": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_pack_1_74bba55c-1b50-4ff4-846e-7004090ccbed.jpg?v=1794136934"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_pack_1_74bba55c-1b50-4ff4-846e-7004090ccbed.jpg?v=1794136934",
+      "src": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_pack_1_74bba55c-1b50-4ff4-846e-7004090ccbed.jpg?v=1794136934",
       "width": 1900
     },
     {
@@ -692,12 +692,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_2_61cbb5e1-092f-4274-a7b7-1169f5c0cef6.jpg?v=1794136933"
+        "src": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_2_61cbb5e1-092f-4274-a7b7-1169f5c0cef6.jpg?v=1794136933"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_2_61cbb5e1-092f-4274-a7b7-1169f5c0cef6.jpg?v=1794136933",
+      "src": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_2_61cbb5e1-092f-4274-a7b7-1169f5c0cef6.jpg?v=1794136933",
       "width": 1900
     },
     {
@@ -708,12 +708,12 @@
         "aspect_ratio": 0.667,
         "height": 6000,
         "width": 4000,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_4_66a0b6c4-6bca-4b81-aced-46b279b51cb9.jpg?v=1794136936"
+        "src": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_4_66a0b6c4-6bca-4b81-aced-46b279b51cb9.jpg?v=1794136936"
       },
       "aspect_ratio": 0.667,
       "height": 6000,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_4_66a0b6c4-6bca-4b81-aced-46b279b51cb9.jpg?v=1794136936",
+      "src": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_4_66a0b6c4-6bca-4b81-aced-46b279b51cb9.jpg?v=1794136936",
       "width": 4000
     },
     {
@@ -724,12 +724,12 @@
         "aspect_ratio": 0.667,
         "height": 4032,
         "width": 2688,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_pack_1_ff0fcfbc-c2fe-4516-aa49-49d1c46a7963.png?v=1794136935"
+        "src": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_pack_1_ff0fcfbc-c2fe-4516-aa49-49d1c46a7963.png?v=1794136935"
       },
       "aspect_ratio": 0.667,
       "height": 4032,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_bark_everyday_rtw_pack_1_ff0fcfbc-c2fe-4516-aa49-49d1c46a7963.png?v=1794136935",
+      "src": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_pack_1_ff0fcfbc-c2fe-4516-aa49-49d1c46a7963.png?v=1794136935",
       "width": 2688
     },
     {
@@ -740,12 +740,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934"
+        "src": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934",
+      "src": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934",
       "width": 1900
     },
     {
@@ -756,12 +756,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_pack_1_c338bfcd-71de-4a7f-bb23-6a79d6ace0c2.jpg?v=1794136934"
+        "src": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_pack_1_c338bfcd-71de-4a7f-bb23-6a79d6ace0c2.jpg?v=1794136934"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_pack_1_c338bfcd-71de-4a7f-bb23-6a79d6ace0c2.jpg?v=1794136934",
+      "src": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_pack_1_c338bfcd-71de-4a7f-bb23-6a79d6ace0c2.jpg?v=1794136934",
       "width": 1900
     },
     {
@@ -772,12 +772,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_women_2_997265a8-b7c1-4fb0-8a88-b3757dc4db7a.jpg?v=1794136934"
+        "src": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_2_997265a8-b7c1-4fb0-8a88-b3757dc4db7a.jpg?v=1794136934"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_women_2_997265a8-b7c1-4fb0-8a88-b3757dc4db7a.jpg?v=1794136934",
+      "src": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_2_997265a8-b7c1-4fb0-8a88-b3757dc4db7a.jpg?v=1794136934",
       "width": 1900
     },
     {
@@ -788,12 +788,12 @@
         "aspect_ratio": 0.667,
         "height": 6000,
         "width": 4000,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_women_4_66d52c46-d7a3-47ca-a8a7-6ecbc934c375.jpg?v=1794136934"
+        "src": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_4_66d52c46-d7a3-47ca-a8a7-6ecbc934c375.jpg?v=1794136934"
       },
       "aspect_ratio": 0.667,
       "height": 6000,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_women_4_66d52c46-d7a3-47ca-a8a7-6ecbc934c375.jpg?v=1794136934",
+      "src": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_4_66d52c46-d7a3-47ca-a8a7-6ecbc934c375.jpg?v=1794136934",
       "width": 4000
     },
     {
@@ -804,12 +804,12 @@
         "aspect_ratio": 0.667,
         "height": 4032,
         "width": 2688,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_pack_1_0b4b82eb-99c3-4dfb-bac9-6e3e7dca05a8.png?v=1794136938"
+        "src": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_pack_1_0b4b82eb-99c3-4dfb-bac9-6e3e7dca05a8.png?v=1794136938"
       },
       "aspect_ratio": 0.667,
       "height": 4032,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_fleece_zip_jacket_black_everyday_rtw_pack_1_0b4b82eb-99c3-4dfb-bac9-6e3e7dca05a8.png?v=1794136938",
+      "src": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_pack_1_0b4b82eb-99c3-4dfb-bac9-6e3e7dca05a8.png?v=1794136938",
       "width": 2688
     }
   ],

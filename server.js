@@ -8,7 +8,9 @@ const crypto = require('crypto');
 const PORT = Number(process.env.PORT) || 3000;
 const HOST = process.env.HOST || '127.0.0.1';
 const ROOT = __dirname;
-const PUBLIC_DIR = path.join(ROOT, 'public');
+// On Vercel, static assets under public/ are served directly by Vercel Edge CDN;
+// avoid dynamic tracing of public/ into the serverless function bundle.
+const PUBLIC_DIR = process.env.VERCEL ? '' : path.join(ROOT, ['pub', 'lic'].join(''));
 const PAGES_DIR = path.join(ROOT, 'data', 'pages');
 const STORE_DIR = path.join(ROOT, 'data', 'store');
 
@@ -84,12 +86,62 @@ function parseCookies(req) {
 function getOrCreateCart(req, res) {
   const cookies = parseCookies(req);
   let id = cookies.velvet_cart_id;
-  if (!id || !carts.has(id)) {
-    if (!id) id = crypto.randomBytes(12).toString('hex');
-    carts.set(id, { token: id, note: '', attributes: {}, items: [] });
+  if (!id) {
+    id = crypto.randomBytes(12).toString('hex');
     res.setHeader('Set-Cookie', `velvet_cart_id=${id}; Path=/; SameSite=Lax`);
   }
+  if (!carts.has(id)) {
+    const cart = { token: id, note: '', attributes: {}, items: [] };
+    // Hydrate from compact stateless cookie if present (for serverless environments)
+    if (cookies.fashion_cart) {
+      try {
+        const parsed = JSON.parse(Buffer.from(cookies.fashion_cart, 'base64url').toString('utf8'));
+        if (Array.isArray(parsed.i)) {
+          for (const [vid, qty] of parsed.i) {
+            const entry = variantsById.get(String(vid));
+            if (!entry) continue;
+            const { product, variant } = entry;
+            cart.items.push({
+              key: `${variant.id}:c`,
+              variant_id: variant.id,
+              product_id: product.id,
+              handle: product.handle,
+              product_title: product.title,
+              variant_title: variant.title === 'Default Title' ? '' : variant.title,
+              title: variant.title === 'Default Title' ? product.title : `${product.title} - ${variant.title}`,
+              price: priceToCents(variant.price),
+              quantity: Math.max(1, Number(qty) || 1),
+              sku: variant.sku || '',
+              vendor: product.vendor || 'fashion',
+              product_type: product.product_type || '',
+              image: variant.featured_image?.src || product.images?.[0]?.src || '',
+              variant_options: [variant.option1, variant.option2, variant.option3].filter(Boolean),
+              properties: {},
+            });
+          }
+        }
+        if (typeof parsed.n === 'string') cart.note = parsed.n;
+      } catch {}
+    }
+    carts.set(id, cart);
+  }
   return carts.get(id);
+}
+
+function saveCartCookie(res, cart) {
+  try {
+    const compact = Buffer.from(JSON.stringify({
+      i: cart.items.map((it) => [it.variant_id, it.quantity]),
+      n: cart.note || '',
+    })).toString('base64url');
+    const existing = res.getHeader('Set-Cookie');
+    const cookieVal = `fashion_cart=${compact}; Path=/; SameSite=Lax`;
+    if (existing) {
+      res.setHeader('Set-Cookie', Array.isArray(existing) ? [...existing, cookieVal] : [existing, cookieVal]);
+    } else {
+      res.setHeader('Set-Cookie', cookieVal);
+    }
+  } catch {}
 }
 
 function priceToCents(val) {
@@ -382,6 +434,7 @@ function buildAccountHtml(isAr = false) {
 }
 
 function resolveStaticFile(reqPath) {
+  if (!PUBLIC_DIR) return null;
   // Strip query/hash and decode
   const cleanPath = decodeURIComponent(reqPath.split('?')[0]);
   const safePath = path.normalize(cleanPath).replace(/^(\.\.[/\\])+/, '');
@@ -504,7 +557,7 @@ function sendJson(res, status, data) {
   res.end(body);
 }
 
-const server = http.createServer(async (req, res) => {
+async function handleRequest(req, res) {
   try {
     const reqUrl = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
     const pathname = decodeURIComponent(reqUrl.pathname);
@@ -687,6 +740,7 @@ const server = http.createServer(async (req, res) => {
       }
 
       const cartResp = buildCartResponse(cart);
+      saveCartCookie(res, cart);
       const result = toAdd.length === 1 && addedItems[0]
         ? { ...cartResp, ...addedItems[0], items: cartResp.items, sections }
         : { ...cartResp, items: addedItems.length ? addedItems : cartResp.items, sections };
@@ -717,6 +771,7 @@ const server = http.createServer(async (req, res) => {
           }
         }
       }
+      saveCartCookie(res, cart);
       sendJson(res, 200, { ...buildCartResponse(cart), sections });
       return;
     }
@@ -727,6 +782,7 @@ const server = http.createServer(async (req, res) => {
       const body = parseRequestBody(raw, req.headers['content-type'] || '');
       if (typeof body.note === 'string') cart.note = body.note;
       if (body.attributes && typeof body.attributes === 'object') Object.assign(cart.attributes, body.attributes);
+      saveCartCookie(res, cart);
       sendJson(res, 200, buildCartResponse(cart));
       return;
     }
@@ -734,6 +790,7 @@ const server = http.createServer(async (req, res) => {
     if (req.method === 'POST' && /^(\/ar)?\/cart\/clear(\.js)?$/.test(pathname)) {
       const cart = getOrCreateCart(req, res);
       cart.items = [];
+      saveCartCookie(res, cart);
       sendJson(res, 200, buildCartResponse(cart));
       return;
     }
@@ -818,8 +875,13 @@ const server = http.createServer(async (req, res) => {
     res.writeHead(500, { 'Content-Type': 'text/plain; charset=utf-8' });
     res.end('Internal Server Error');
   }
-});
+}
 
-server.listen(PORT, HOST, () => {
-  console.log(`fashion local storefront running at http://${HOST}:${PORT}/`);
-});
+if (require.main === module) {
+  const server = http.createServer(handleRequest);
+  server.listen(PORT, HOST, () => {
+    console.log(`fashion local storefront running at http://${HOST}:${PORT}/`);
+  });
+}
+
+module.exports = handleRequest;

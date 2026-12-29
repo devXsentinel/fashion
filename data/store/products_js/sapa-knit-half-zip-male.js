@@ -46,7 +46,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926",
+        "src": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926",
         "variant_ids": [
           51823147384999,
           51823147417767,
@@ -75,7 +75,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926"
+          "src": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926"
         }
       },
       "quantity_rule": {
@@ -105,7 +105,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926",
+        "src": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926",
         "variant_ids": [
           51823147384999,
           51823147417767,
@@ -134,7 +134,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926"
+          "src": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926"
         }
       },
       "quantity_rule": {
@@ -164,7 +164,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926",
+        "src": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926",
         "variant_ids": [
           51823147384999,
           51823147417767,
@@ -193,7 +193,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926"
+          "src": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926"
         }
       },
       "quantity_rule": {
@@ -223,7 +223,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926",
+        "src": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926",
         "variant_ids": [
           51823147384999,
           51823147417767,
@@ -252,7 +252,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926"
+          "src": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926"
         }
       },
       "quantity_rule": {
@@ -282,7 +282,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926",
+        "src": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926",
         "variant_ids": [
           51823147384999,
           51823147417767,
@@ -311,7 +311,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926"
+          "src": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926"
         }
       },
       "quantity_rule": {
@@ -341,7 +341,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927",
+        "src": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927",
         "variant_ids": [
           51826627543207,
           51826627575975,
@@ -370,7 +370,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927"
+          "src": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927"
         }
       },
       "quantity_rule": {
@@ -400,7 +400,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927",
+        "src": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927",
         "variant_ids": [
           51826627543207,
           51826627575975,
@@ -429,7 +429,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927"
+          "src": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927"
         }
       },
       "quantity_rule": {
@@ -459,7 +459,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927",
+        "src": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927",
         "variant_ids": [
           51826627543207,
           51826627575975,
@@ -488,7 +488,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927"
+          "src": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927"
         }
       },
       "quantity_rule": {
@@ -518,7 +518,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927",
+        "src": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927",
         "variant_ids": [
           51826627543207,
           51826627575975,
@@ -547,7 +547,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927"
+          "src": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927"
         }
       },
       "quantity_rule": {
@@ -577,7 +577,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927",
+        "src": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927",
         "variant_ids": [
           51826627543207,
           51826627575975,
@@ -606,7 +606,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927"
+          "src": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927"
         }
       },
       "quantity_rule": {
@@ -620,18 +620,18 @@
     }
   ],
   "images": [
-    "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_pack_1_5f437be7-8c48-4c0d-ac72-67e7d30df1fb.jpg?v=1794136926",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_2_0ff542d7-8c23-46b5-9168-56c9fa25e90e.jpg?v=1794136927",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_4_0cfbc0e1-43d5-48e7-87ec-8f790f0329b5.jpg?v=1794136927",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_pack_1_8d0f6ce8-0d39-4732-9157-fd010b0e1aa1.png?v=1794136931",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_pack_1_76a2e601-d018-4b00-945a-4dfec61258f7.jpg?v=1794136926",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_2_5c38140e-7a21-49a8-8ee0-cd1f3bcd4cf0.jpg?v=1794136927",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_4_84bd85ad-002d-4642-b48f-20f72eafb05a.jpg?v=1794136927",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_pack_1_86f4c2ce-1ff3-4fc7-8a18-9c9e616dff17.png?v=1794136931"
+    "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927",
+    "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_pack_1_5f437be7-8c48-4c0d-ac72-67e7d30df1fb.jpg?v=1794136926",
+    "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_2_0ff542d7-8c23-46b5-9168-56c9fa25e90e.jpg?v=1794136927",
+    "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_4_0cfbc0e1-43d5-48e7-87ec-8f790f0329b5.jpg?v=1794136927",
+    "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_pack_1_8d0f6ce8-0d39-4732-9157-fd010b0e1aa1.png?v=1794136931",
+    "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926",
+    "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_pack_1_76a2e601-d018-4b00-945a-4dfec61258f7.jpg?v=1794136926",
+    "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_2_5c38140e-7a21-49a8-8ee0-cd1f3bcd4cf0.jpg?v=1794136927",
+    "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_4_84bd85ad-002d-4642-b48f-20f72eafb05a.jpg?v=1794136927",
+    "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_pack_1_86f4c2ce-1ff3-4fc7-8a18-9c9e616dff17.png?v=1794136931"
   ],
-  "featured_image": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927",
+  "featured_image": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927",
   "options": [
     {
       "name": "Color",
@@ -663,12 +663,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927"
+        "src": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927",
+      "src": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927",
       "width": 1900
     },
     {
@@ -679,12 +679,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_pack_1_5f437be7-8c48-4c0d-ac72-67e7d30df1fb.jpg?v=1794136926"
+        "src": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_pack_1_5f437be7-8c48-4c0d-ac72-67e7d30df1fb.jpg?v=1794136926"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_pack_1_5f437be7-8c48-4c0d-ac72-67e7d30df1fb.jpg?v=1794136926",
+      "src": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_pack_1_5f437be7-8c48-4c0d-ac72-67e7d30df1fb.jpg?v=1794136926",
       "width": 1900
     },
     {
@@ -695,12 +695,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_2_0ff542d7-8c23-46b5-9168-56c9fa25e90e.jpg?v=1794136927"
+        "src": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_2_0ff542d7-8c23-46b5-9168-56c9fa25e90e.jpg?v=1794136927"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_2_0ff542d7-8c23-46b5-9168-56c9fa25e90e.jpg?v=1794136927",
+      "src": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_2_0ff542d7-8c23-46b5-9168-56c9fa25e90e.jpg?v=1794136927",
       "width": 1900
     },
     {
@@ -711,12 +711,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_4_0cfbc0e1-43d5-48e7-87ec-8f790f0329b5.jpg?v=1794136927"
+        "src": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_4_0cfbc0e1-43d5-48e7-87ec-8f790f0329b5.jpg?v=1794136927"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_4_0cfbc0e1-43d5-48e7-87ec-8f790f0329b5.jpg?v=1794136927",
+      "src": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_4_0cfbc0e1-43d5-48e7-87ec-8f790f0329b5.jpg?v=1794136927",
       "width": 1900
     },
     {
@@ -727,12 +727,12 @@
         "aspect_ratio": 0.667,
         "height": 4032,
         "width": 2688,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_pack_1_8d0f6ce8-0d39-4732-9157-fd010b0e1aa1.png?v=1794136931"
+        "src": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_pack_1_8d0f6ce8-0d39-4732-9157-fd010b0e1aa1.png?v=1794136931"
       },
       "aspect_ratio": 0.667,
       "height": 4032,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_pack_1_8d0f6ce8-0d39-4732-9157-fd010b0e1aa1.png?v=1794136931",
+      "src": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_pack_1_8d0f6ce8-0d39-4732-9157-fd010b0e1aa1.png?v=1794136931",
       "width": 2688
     },
     {
@@ -743,12 +743,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926"
+        "src": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926",
+      "src": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926",
       "width": 1900
     },
     {
@@ -759,12 +759,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_pack_1_76a2e601-d018-4b00-945a-4dfec61258f7.jpg?v=1794136926"
+        "src": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_pack_1_76a2e601-d018-4b00-945a-4dfec61258f7.jpg?v=1794136926"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_pack_1_76a2e601-d018-4b00-945a-4dfec61258f7.jpg?v=1794136926",
+      "src": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_pack_1_76a2e601-d018-4b00-945a-4dfec61258f7.jpg?v=1794136926",
       "width": 1900
     },
     {
@@ -775,12 +775,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_2_5c38140e-7a21-49a8-8ee0-cd1f3bcd4cf0.jpg?v=1794136927"
+        "src": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_2_5c38140e-7a21-49a8-8ee0-cd1f3bcd4cf0.jpg?v=1794136927"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_2_5c38140e-7a21-49a8-8ee0-cd1f3bcd4cf0.jpg?v=1794136927",
+      "src": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_2_5c38140e-7a21-49a8-8ee0-cd1f3bcd4cf0.jpg?v=1794136927",
       "width": 1900
     },
     {
@@ -791,12 +791,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_4_84bd85ad-002d-4642-b48f-20f72eafb05a.jpg?v=1794136927"
+        "src": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_4_84bd85ad-002d-4642-b48f-20f72eafb05a.jpg?v=1794136927"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_4_84bd85ad-002d-4642-b48f-20f72eafb05a.jpg?v=1794136927",
+      "src": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_4_84bd85ad-002d-4642-b48f-20f72eafb05a.jpg?v=1794136927",
       "width": 1900
     },
     {
@@ -807,12 +807,12 @@
         "aspect_ratio": 0.667,
         "height": 4032,
         "width": 2688,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_pack_1_86f4c2ce-1ff3-4fc7-8a18-9c9e616dff17.png?v=1794136931"
+        "src": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_pack_1_86f4c2ce-1ff3-4fc7-8a18-9c9e616dff17.png?v=1794136931"
       },
       "aspect_ratio": 0.667,
       "height": 4032,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_pack_1_86f4c2ce-1ff3-4fc7-8a18-9c9e616dff17.png?v=1794136931",
+      "src": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_pack_1_86f4c2ce-1ff3-4fc7-8a18-9c9e616dff17.png?v=1794136931",
       "width": 2688
     }
   ],

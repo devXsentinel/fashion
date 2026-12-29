@@ -46,7 +46,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954",
+        "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954",
         "variant_ids": [
           51823151743143,
           51823151775911,
@@ -75,7 +75,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954"
+          "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954"
         }
       },
       "quantity_rule": {
@@ -105,7 +105,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954",
+        "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954",
         "variant_ids": [
           51823151743143,
           51823151775911,
@@ -134,7 +134,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954"
+          "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954"
         }
       },
       "quantity_rule": {
@@ -164,7 +164,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954",
+        "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954",
         "variant_ids": [
           51823151743143,
           51823151775911,
@@ -193,7 +193,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954"
+          "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954"
         }
       },
       "quantity_rule": {
@@ -223,7 +223,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954",
+        "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954",
         "variant_ids": [
           51823151743143,
           51823151775911,
@@ -252,7 +252,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954"
+          "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954"
         }
       },
       "quantity_rule": {
@@ -282,7 +282,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954",
+        "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954",
         "variant_ids": [
           51823151743143,
           51823151775911,
@@ -311,7 +311,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954"
+          "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954"
         }
       },
       "quantity_rule": {
@@ -341,7 +341,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955",
+        "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955",
         "variant_ids": [
           51826559811751,
           51826559844519,
@@ -370,7 +370,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955"
+          "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955"
         }
       },
       "quantity_rule": {
@@ -400,7 +400,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955",
+        "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955",
         "variant_ids": [
           51826559811751,
           51826559844519,
@@ -429,7 +429,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955"
+          "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955"
         }
       },
       "quantity_rule": {
@@ -459,7 +459,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955",
+        "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955",
         "variant_ids": [
           51826559811751,
           51826559844519,
@@ -488,7 +488,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955"
+          "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955"
         }
       },
       "quantity_rule": {
@@ -518,7 +518,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955",
+        "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955",
         "variant_ids": [
           51826559811751,
           51826559844519,
@@ -547,7 +547,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955"
+          "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955"
         }
       },
       "quantity_rule": {
@@ -577,7 +577,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955",
+        "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955",
         "variant_ids": [
           51826559811751,
           51826559844519,
@@ -606,7 +606,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955"
+          "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955"
         }
       },
       "quantity_rule": {
@@ -620,17 +620,17 @@
     }
   ],
   "images": [
-    "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_pack_1_9cd5a4eb-0915-4fdb-a5be-66f9adbf3049.jpg?v=1794136955",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_2_fb3904d3-dd82-49bb-a58a-c58ecc3fa9e3.jpg?v=1794136955",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_4_44e0e6b8-6fe7-416e-ba93-1da6cf49c6a6.jpg?v=1794136955",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_pack_1_34f36093-fb27-48a6-b0a3-5d9f09dff368.png?v=1794136957",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_pack_1_bef7e92f-ba2b-470e-8073-869a4cd97aab.jpg?v=1794136955",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_2_ad41e4d8-8f2b-474b-a2b8-1c34a29c8cfd.jpg?v=1794136955",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_pack_1_fe6d36f7-12ad-431c-8b00-3d2abb7ab32d.png?v=1794136956"
+    "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954",
+    "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_pack_1_9cd5a4eb-0915-4fdb-a5be-66f9adbf3049.jpg?v=1794136955",
+    "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_2_fb3904d3-dd82-49bb-a58a-c58ecc3fa9e3.jpg?v=1794136955",
+    "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_4_44e0e6b8-6fe7-416e-ba93-1da6cf49c6a6.jpg?v=1794136955",
+    "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_pack_1_34f36093-fb27-48a6-b0a3-5d9f09dff368.png?v=1794136957",
+    "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_pack_1_bef7e92f-ba2b-470e-8073-869a4cd97aab.jpg?v=1794136955",
+    "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_2_ad41e4d8-8f2b-474b-a2b8-1c34a29c8cfd.jpg?v=1794136955",
+    "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955",
+    "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_pack_1_fe6d36f7-12ad-431c-8b00-3d2abb7ab32d.png?v=1794136956"
   ],
-  "featured_image": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954",
+  "featured_image": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954",
   "options": [
     {
       "name": "Color",
@@ -662,12 +662,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954"
+        "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954",
+      "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954",
       "width": 1900
     },
     {
@@ -678,12 +678,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_pack_1_9cd5a4eb-0915-4fdb-a5be-66f9adbf3049.jpg?v=1794136955"
+        "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_pack_1_9cd5a4eb-0915-4fdb-a5be-66f9adbf3049.jpg?v=1794136955"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_pack_1_9cd5a4eb-0915-4fdb-a5be-66f9adbf3049.jpg?v=1794136955",
+      "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_pack_1_9cd5a4eb-0915-4fdb-a5be-66f9adbf3049.jpg?v=1794136955",
       "width": 1900
     },
     {
@@ -694,12 +694,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_2_fb3904d3-dd82-49bb-a58a-c58ecc3fa9e3.jpg?v=1794136955"
+        "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_2_fb3904d3-dd82-49bb-a58a-c58ecc3fa9e3.jpg?v=1794136955"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_2_fb3904d3-dd82-49bb-a58a-c58ecc3fa9e3.jpg?v=1794136955",
+      "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_2_fb3904d3-dd82-49bb-a58a-c58ecc3fa9e3.jpg?v=1794136955",
       "width": 1900
     },
     {
@@ -710,12 +710,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_4_44e0e6b8-6fe7-416e-ba93-1da6cf49c6a6.jpg?v=1794136955"
+        "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_4_44e0e6b8-6fe7-416e-ba93-1da6cf49c6a6.jpg?v=1794136955"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_4_44e0e6b8-6fe7-416e-ba93-1da6cf49c6a6.jpg?v=1794136955",
+      "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_4_44e0e6b8-6fe7-416e-ba93-1da6cf49c6a6.jpg?v=1794136955",
       "width": 1900
     },
     {
@@ -726,12 +726,12 @@
         "aspect_ratio": 0.667,
         "height": 4032,
         "width": 2688,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_pack_1_34f36093-fb27-48a6-b0a3-5d9f09dff368.png?v=1794136957"
+        "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_pack_1_34f36093-fb27-48a6-b0a3-5d9f09dff368.png?v=1794136957"
       },
       "aspect_ratio": 0.667,
       "height": 4032,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_pack_1_34f36093-fb27-48a6-b0a3-5d9f09dff368.png?v=1794136957",
+      "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_pack_1_34f36093-fb27-48a6-b0a3-5d9f09dff368.png?v=1794136957",
       "width": 2688
     },
     {
@@ -742,12 +742,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_pack_1_bef7e92f-ba2b-470e-8073-869a4cd97aab.jpg?v=1794136955"
+        "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_pack_1_bef7e92f-ba2b-470e-8073-869a4cd97aab.jpg?v=1794136955"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_pack_1_bef7e92f-ba2b-470e-8073-869a4cd97aab.jpg?v=1794136955",
+      "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_pack_1_bef7e92f-ba2b-470e-8073-869a4cd97aab.jpg?v=1794136955",
       "width": 1900
     },
     {
@@ -758,12 +758,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_2_ad41e4d8-8f2b-474b-a2b8-1c34a29c8cfd.jpg?v=1794136955"
+        "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_2_ad41e4d8-8f2b-474b-a2b8-1c34a29c8cfd.jpg?v=1794136955"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_2_ad41e4d8-8f2b-474b-a2b8-1c34a29c8cfd.jpg?v=1794136955",
+      "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_2_ad41e4d8-8f2b-474b-a2b8-1c34a29c8cfd.jpg?v=1794136955",
       "width": 1900
     },
     {
@@ -774,12 +774,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955"
+        "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955",
+      "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955",
       "width": 1900
     },
     {
@@ -790,12 +790,12 @@
         "aspect_ratio": 0.667,
         "height": 4032,
         "width": 2688,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_pack_1_fe6d36f7-12ad-431c-8b00-3d2abb7ab32d.png?v=1794136956"
+        "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_pack_1_fe6d36f7-12ad-431c-8b00-3d2abb7ab32d.png?v=1794136956"
       },
       "aspect_ratio": 0.667,
       "height": 4032,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_pocket_rain_pants_wide_w3_black_rainwear_pack_1_fe6d36f7-12ad-431c-8b00-3d2abb7ab32d.png?v=1794136956",
+      "src": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_pack_1_fe6d36f7-12ad-431c-8b00-3d2abb7ab32d.png?v=1794136956",
       "width": 2688
     }
   ],

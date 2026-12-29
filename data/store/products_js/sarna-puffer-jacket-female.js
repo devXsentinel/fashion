@@ -45,7 +45,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923",
+        "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923",
         "variant_ids": [
           51826654281895,
           51826654314663,
@@ -74,7 +74,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923"
+          "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923"
         }
       },
       "quantity_rule": {
@@ -104,7 +104,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923",
+        "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923",
         "variant_ids": [
           51826654281895,
           51826654314663,
@@ -133,7 +133,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923"
+          "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923"
         }
       },
       "quantity_rule": {
@@ -163,7 +163,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923",
+        "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923",
         "variant_ids": [
           51826654281895,
           51826654314663,
@@ -192,7 +192,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923"
+          "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923"
         }
       },
       "quantity_rule": {
@@ -222,7 +222,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923",
+        "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923",
         "variant_ids": [
           51826654281895,
           51826654314663,
@@ -251,7 +251,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923"
+          "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923"
         }
       },
       "quantity_rule": {
@@ -281,7 +281,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923",
+        "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923",
         "variant_ids": [
           51826654281895,
           51826654314663,
@@ -310,7 +310,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923"
+          "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923"
         }
       },
       "quantity_rule": {
@@ -340,7 +340,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921",
+        "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921",
         "variant_ids": [
           51823145549991,
           51823145582759,
@@ -369,7 +369,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921"
+          "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921"
         }
       },
       "quantity_rule": {
@@ -399,7 +399,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921",
+        "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921",
         "variant_ids": [
           51823145549991,
           51823145582759,
@@ -428,7 +428,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921"
+          "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921"
         }
       },
       "quantity_rule": {
@@ -458,7 +458,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921",
+        "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921",
         "variant_ids": [
           51823145549991,
           51823145582759,
@@ -487,7 +487,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921"
+          "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921"
         }
       },
       "quantity_rule": {
@@ -517,7 +517,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921",
+        "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921",
         "variant_ids": [
           51823145549991,
           51823145582759,
@@ -546,7 +546,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921"
+          "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921"
         }
       },
       "quantity_rule": {
@@ -576,7 +576,7 @@
         "alt": null,
         "width": 1900,
         "height": 2850,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921",
+        "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921",
         "variant_ids": [
           51823145549991,
           51823145582759,
@@ -605,7 +605,7 @@
           "aspect_ratio": 0.667,
           "height": 2850,
           "width": 1900,
-          "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921"
+          "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921"
         }
       },
       "quantity_rule": {
@@ -619,18 +619,18 @@
     }
   ],
   "images": [
-    "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_pack_1_9758ba58-b05e-44e0-9151-ee9768dffbb7.jpg?v=1794136922",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_2_eb452764-24f2-4b82-b341-3846600c6d1d.jpg?v=1794136922",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_4_29a880f9-0aa3-47b7-b099-366237262ffb.jpg?v=1794136924",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_pack_1_d23ea10a-d848-481f-91cd-c51f8198b21f.png?v=1794136926",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_pack_1_ce6684e1-f23e-43c4-b663-d29992424e08.jpg?v=1794136922",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_2_41ae71af-c814-4d46-8b84-870cd199ead7.jpg?v=1794136922",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_detail_1.jpg?v=1794136923",
-    "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_4_9a21feaf-74ed-48ec-b4c4-b10bd1738246.jpg?v=1794136922"
+    "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923",
+    "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_pack_1_9758ba58-b05e-44e0-9151-ee9768dffbb7.jpg?v=1794136922",
+    "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_2_eb452764-24f2-4b82-b341-3846600c6d1d.jpg?v=1794136922",
+    "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_4_29a880f9-0aa3-47b7-b099-366237262ffb.jpg?v=1794136924",
+    "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_pack_1_d23ea10a-d848-481f-91cd-c51f8198b21f.png?v=1794136926",
+    "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921",
+    "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_pack_1_ce6684e1-f23e-43c4-b663-d29992424e08.jpg?v=1794136922",
+    "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_2_41ae71af-c814-4d46-8b84-870cd199ead7.jpg?v=1794136922",
+    "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_detail_1.jpg?v=1794136923",
+    "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_4_9a21feaf-74ed-48ec-b4c4-b10bd1738246.jpg?v=1794136922"
   ],
-  "featured_image": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923",
+  "featured_image": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923",
   "options": [
     {
       "name": "Color",
@@ -662,12 +662,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923"
+        "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923",
+      "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923",
       "width": 1900
     },
     {
@@ -678,12 +678,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_pack_1_9758ba58-b05e-44e0-9151-ee9768dffbb7.jpg?v=1794136922"
+        "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_pack_1_9758ba58-b05e-44e0-9151-ee9768dffbb7.jpg?v=1794136922"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_pack_1_9758ba58-b05e-44e0-9151-ee9768dffbb7.jpg?v=1794136922",
+      "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_pack_1_9758ba58-b05e-44e0-9151-ee9768dffbb7.jpg?v=1794136922",
       "width": 1900
     },
     {
@@ -694,12 +694,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_2_eb452764-24f2-4b82-b341-3846600c6d1d.jpg?v=1794136922"
+        "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_2_eb452764-24f2-4b82-b341-3846600c6d1d.jpg?v=1794136922"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_2_eb452764-24f2-4b82-b341-3846600c6d1d.jpg?v=1794136922",
+      "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_2_eb452764-24f2-4b82-b341-3846600c6d1d.jpg?v=1794136922",
       "width": 1900
     },
     {
@@ -710,12 +710,12 @@
         "aspect_ratio": 0.667,
         "height": 6000,
         "width": 4000,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_4_29a880f9-0aa3-47b7-b099-366237262ffb.jpg?v=1794136924"
+        "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_4_29a880f9-0aa3-47b7-b099-366237262ffb.jpg?v=1794136924"
       },
       "aspect_ratio": 0.667,
       "height": 6000,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_4_29a880f9-0aa3-47b7-b099-366237262ffb.jpg?v=1794136924",
+      "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_4_29a880f9-0aa3-47b7-b099-366237262ffb.jpg?v=1794136924",
       "width": 4000
     },
     {
@@ -726,12 +726,12 @@
         "aspect_ratio": 0.667,
         "height": 4032,
         "width": 2688,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_pack_1_d23ea10a-d848-481f-91cd-c51f8198b21f.png?v=1794136926"
+        "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_pack_1_d23ea10a-d848-481f-91cd-c51f8198b21f.png?v=1794136926"
       },
       "aspect_ratio": 0.667,
       "height": 4032,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_pack_1_d23ea10a-d848-481f-91cd-c51f8198b21f.png?v=1794136926",
+      "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_pack_1_d23ea10a-d848-481f-91cd-c51f8198b21f.png?v=1794136926",
       "width": 2688
     },
     {
@@ -742,12 +742,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921"
+        "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921",
+      "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921",
       "width": 1900
     },
     {
@@ -758,12 +758,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_pack_1_ce6684e1-f23e-43c4-b663-d29992424e08.jpg?v=1794136922"
+        "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_pack_1_ce6684e1-f23e-43c4-b663-d29992424e08.jpg?v=1794136922"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_pack_1_ce6684e1-f23e-43c4-b663-d29992424e08.jpg?v=1794136922",
+      "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_pack_1_ce6684e1-f23e-43c4-b663-d29992424e08.jpg?v=1794136922",
       "width": 1900
     },
     {
@@ -774,12 +774,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_2_41ae71af-c814-4d46-8b84-870cd199ead7.jpg?v=1794136922"
+        "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_2_41ae71af-c814-4d46-8b84-870cd199ead7.jpg?v=1794136922"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_2_41ae71af-c814-4d46-8b84-870cd199ead7.jpg?v=1794136922",
+      "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_2_41ae71af-c814-4d46-8b84-870cd199ead7.jpg?v=1794136922",
       "width": 1900
     },
     {
@@ -790,12 +790,12 @@
         "aspect_ratio": 0.667,
         "height": 2850,
         "width": 1900,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_detail_1.jpg?v=1794136923"
+        "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_detail_1.jpg?v=1794136923"
       },
       "aspect_ratio": 0.667,
       "height": 2850,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_detail_1.jpg?v=1794136923",
+      "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_detail_1.jpg?v=1794136923",
       "width": 1900
     },
     {
@@ -806,12 +806,12 @@
         "aspect_ratio": 0.667,
         "height": 6000,
         "width": 4000,
-        "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_4_9a21feaf-74ed-48ec-b4c4-b10bd1738246.jpg?v=1794136922"
+        "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_4_9a21feaf-74ed-48ec-b4c4-b10bd1738246.jpg?v=1794136922"
       },
       "aspect_ratio": 0.667,
       "height": 6000,
       "media_type": "image",
-      "src": "/cdn/s/files/1/0705/8155/1271/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_4_9a21feaf-74ed-48ec-b4c4-b10bd1738246.jpg?v=1794136922",
+      "src": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_4_9a21feaf-74ed-48ec-b4c4-b10bd1738246.jpg?v=1794136922",
       "width": 4000
     }
   ],
