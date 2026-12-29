@@ -9,10 +9,17 @@
 </p>
 
 <p align="center">
+  <a href="https://fashion-teal-chi.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Live%20Demo-fashion--teal--chi.vercel.app-0f1011?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" />
+  </a>
   <img src="https://img.shields.io/badge/Node.js-%3E%3D18.0.0-0f1011?style=flat-square" alt="Node.js >= 18" />
   <img src="https://img.shields.io/badge/Dependencies-Zero-0f1011?style=flat-square" alt="Zero Dependencies" />
   <img src="https://img.shields.io/badge/Locales-EN%20%7C%20AR%20(RTL)-0f1011?style=flat-square" alt="EN and AR RTL" />
   <img src="https://img.shields.io/badge/Catalog-17%20Products%20%C2%B7%206%20Collections-0f1011?style=flat-square" alt="17 Products 6 Collections" />
+</p>
+
+<p align="center">
+  <strong>Live Site:</strong> <a href="https://fashion-teal-chi.vercel.app/">https://fashion-teal-chi.vercel.app/</a>
 </p>
 
 ---
