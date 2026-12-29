@@ -1,0 +1,74 @@
+{
+  "handle": "pocket-rain-pants-wide-female",
+  "title": "Pocket Rain Pants Wide",
+  "url": "/products/pocket-rain-pants-wide-female",
+  "image": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_women_1_d03afcbf-e203-4d9a-95e8-29b4df7bef9b.jpg?v=1794136956&width=300",
+  "available": false,
+  "single": false,
+  "variants": [
+    {
+      "id": 51823151906983,
+      "title": "Black / XS",
+      "available": false,
+      "price": "$150.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_women_4_e06dd4c5-deb1-44e0-a4e2-79b216174314.jpg?v=1794136956&width=300"
+    },
+    {
+      "id": 51826551455911,
+      "title": "Black / S",
+      "available": false,
+      "price": "$150.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_women_4_e06dd4c5-deb1-44e0-a4e2-79b216174314.jpg?v=1794136956&width=300"
+    },
+    {
+      "id": 51826551488679,
+      "title": "Black / M",
+      "available": false,
+      "price": "$150.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_women_4_e06dd4c5-deb1-44e0-a4e2-79b216174314.jpg?v=1794136956&width=300"
+    },
+    {
+      "id": 51826551521447,
+      "title": "Black / L",
+      "available": false,
+      "price": "$150.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_women_4_e06dd4c5-deb1-44e0-a4e2-79b216174314.jpg?v=1794136956&width=300"
+    },
+    {
+      "id": 51826551554215,
+      "title": "coffee / XS",
+      "available": false,
+      "price": "$150.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_women_4_4148bbc0-5c14-4a85-a3f3-ad5157469179.jpg?v=1794136956&width=300"
+    },
+    {
+      "id": 51826551586983,
+      "title": "coffee / S",
+      "available": false,
+      "price": "$150.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_women_4_4148bbc0-5c14-4a85-a3f3-ad5157469179.jpg?v=1794136956&width=300"
+    },
+    {
+      "id": 51826551619751,
+      "title": "coffee / M",
+      "available": false,
+      "price": "$150.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_women_4_4148bbc0-5c14-4a85-a3f3-ad5157469179.jpg?v=1794136956&width=300"
+    },
+    {
+      "id": 51826551652519,
+      "title": "coffee / L",
+      "available": false,
+      "price": "$150.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_women_4_4148bbc0-5c14-4a85-a3f3-ad5157469179.jpg?v=1794136956&width=300"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "handle": "sarna-puffer-jacket-female",
+  "title": "Sarna Puffer Jacket",
+  "url": "/products/sarna-puffer-jacket-female",
+  "image": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923&width=300",
+  "available": false,
+  "single": false,
+  "variants": [
+    {
+      "id": 51826654281895,
+      "title": "Green / XS",
+      "available": false,
+      "price": "$495.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923&width=300"
+    },
+    {
+      "id": 51826654314663,
+      "title": "Green / S",
+      "available": false,
+      "price": "$495.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923&width=300"
+    },
+    {
+      "id": 51826654347431,
+      "title": "Green / M",
+      "available": false,
+      "price": "$495.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923&width=300"
+    },
+    {
+      "id": 51826654380199,
+      "title": "Green / L",
+      "available": false,
+      "price": "$495.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923&width=300"
+    },
+    {
+      "id": 51826654412967,
+      "title": "Green / XL",
+      "available": false,
+      "price": "$495.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_envy_thermal_women_1_ba3d1561-5828-486c-ab74-effb958c5bc0.jpg?v=1794136923&width=300"
+    },
+    {
+      "id": 51823145549991,
+      "title": "Black / XS",
+      "available": false,
+      "price": "$495.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921&width=300"
+    },
+    {
+      "id": 51823145582759,
+      "title": "Black / S",
+      "available": false,
+      "price": "$495.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921&width=300"
+    },
+    {
+      "id": 51823145615527,
+      "title": "Black / M",
+      "available": false,
+      "price": "$495.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921&width=300"
+    },
+    {
+      "id": 51823145648295,
+      "title": "Black / L",
+      "available": false,
+      "price": "$495.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921&width=300"
+    },
+    {
+      "id": 51823145681063,
+      "title": "Black / XL",
+      "available": false,
+      "price": "$495.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sarna_puffer_jacket_w4t3_black_thermal_women_1_a2c80937-e4bf-4f96-b336-173f0563995d.jpg?v=1794136921&width=300"
+    }
+  ]
+}

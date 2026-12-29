@@ -1,0 +1,146 @@
+{
+  "handle": "lohja-short-jacket-female",
+  "title": "Lohja Short Insulated Jacket",
+  "url": "/products/lohja-short-jacket-female",
+  "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_tempt_thermal_women_1_9166d505-1d83-4582-a0da-917a96e8683b.jpg?v=1794136907&width=300",
+  "available": false,
+  "single": false,
+  "variants": [
+    {
+      "id": 51823144009895,
+      "title": "Brown / XS",
+      "available": false,
+      "price": "$275.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_tempt_thermal_women_1_9166d505-1d83-4582-a0da-917a96e8683b.jpg?v=1794136907&width=300"
+    },
+    {
+      "id": 51823144042663,
+      "title": "Brown / S",
+      "available": false,
+      "price": "$275.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_tempt_thermal_women_1_9166d505-1d83-4582-a0da-917a96e8683b.jpg?v=1794136907&width=300"
+    },
+    {
+      "id": 51823144075431,
+      "title": "Brown / M",
+      "available": false,
+      "price": "$275.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_tempt_thermal_women_1_9166d505-1d83-4582-a0da-917a96e8683b.jpg?v=1794136907&width=300"
+    },
+    {
+      "id": 51823144108199,
+      "title": "Brown / L",
+      "available": false,
+      "price": "$275.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_tempt_thermal_women_1_9166d505-1d83-4582-a0da-917a96e8683b.jpg?v=1794136907&width=300"
+    },
+    {
+      "id": 51823144140967,
+      "title": "Brown / XL",
+      "available": false,
+      "price": "$275.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_tempt_thermal_women_1_9166d505-1d83-4582-a0da-917a96e8683b.jpg?v=1794136907&width=300"
+    },
+    {
+      "id": 51823143813287,
+      "title": "Black / XS",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_black_thermal_women_1_eb6f8c36-9714-462f-86a4-da57a633dbe3.jpg?v=1794136907&width=300"
+    },
+    {
+      "id": 51823143846055,
+      "title": "Black / S",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_black_thermal_women_1_eb6f8c36-9714-462f-86a4-da57a633dbe3.jpg?v=1794136907&width=300"
+    },
+    {
+      "id": 51823143878823,
+      "title": "Black / M",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_black_thermal_women_1_eb6f8c36-9714-462f-86a4-da57a633dbe3.jpg?v=1794136907&width=300"
+    },
+    {
+      "id": 51823143911591,
+      "title": "Black / L",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_black_thermal_women_1_eb6f8c36-9714-462f-86a4-da57a633dbe3.jpg?v=1794136907&width=300"
+    },
+    {
+      "id": 51823143944359,
+      "title": "Black / XL",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_black_thermal_women_1_eb6f8c36-9714-462f-86a4-da57a633dbe3.jpg?v=1794136907&width=300"
+    },
+    {
+      "id": 51823143977127,
+      "title": "Black / XXL",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_black_thermal_women_1_eb6f8c36-9714-462f-86a4-da57a633dbe3.jpg?v=1794136907&width=300"
+    },
+    {
+      "id": 51826667126951,
+      "title": "Tiffany / XS",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": null
+    },
+    {
+      "id": 51826667159719,
+      "title": "Tiffany / S",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": null
+    },
+    {
+      "id": 51826667192487,
+      "title": "Tiffany / M",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": null
+    },
+    {
+      "id": 51826667225255,
+      "title": "Tiffany / L",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": null
+    },
+    {
+      "id": 51826667258023,
+      "title": "Tiffany / XL",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": null
+    },
+    {
+      "id": 51826667290791,
+      "title": "Tiffany / XXL",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": null
+    }
+  ]
+}

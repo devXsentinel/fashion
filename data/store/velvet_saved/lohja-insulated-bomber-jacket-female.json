@@ -1,0 +1,130 @@
+{
+  "handle": "lohja-insulated-bomber-jacket-female",
+  "title": "Lohja Insulated Bomber Jacket",
+  "url": "/products/lohja-insulated-bomber-jacket-female",
+  "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_bark_thermal_women_1_e54cc6eb-c255-4038-816f-7ec9fcfa23bb.jpg?v=1794136976&width=300",
+  "available": false,
+  "single": false,
+  "variants": [
+    {
+      "id": 51823154299047,
+      "title": "Black / XS",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_black_thermal_women_1_15b4fecd-5c89-443e-9506-b50572225fe9.jpg?v=1794136976&width=300"
+    },
+    {
+      "id": 51823154331815,
+      "title": "Black / S",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_black_thermal_women_1_15b4fecd-5c89-443e-9506-b50572225fe9.jpg?v=1794136976&width=300"
+    },
+    {
+      "id": 51823154364583,
+      "title": "Black / M",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_black_thermal_women_1_15b4fecd-5c89-443e-9506-b50572225fe9.jpg?v=1794136976&width=300"
+    },
+    {
+      "id": 51823154397351,
+      "title": "Black / L",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_black_thermal_women_1_15b4fecd-5c89-443e-9506-b50572225fe9.jpg?v=1794136976&width=300"
+    },
+    {
+      "id": 51823154430119,
+      "title": "Black / XL",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_black_thermal_women_1_15b4fecd-5c89-443e-9506-b50572225fe9.jpg?v=1794136976&width=300"
+    },
+    {
+      "id": 51823175336103,
+      "title": "Brown / XS",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_bark_thermal_women_1_e54cc6eb-c255-4038-816f-7ec9fcfa23bb.jpg?v=1794136976&width=300"
+    },
+    {
+      "id": 51823175401639,
+      "title": "Brown / S",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_bark_thermal_women_1_e54cc6eb-c255-4038-816f-7ec9fcfa23bb.jpg?v=1794136976&width=300"
+    },
+    {
+      "id": 51823175467175,
+      "title": "Brown / M",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_bark_thermal_women_1_e54cc6eb-c255-4038-816f-7ec9fcfa23bb.jpg?v=1794136976&width=300"
+    },
+    {
+      "id": 51823175532711,
+      "title": "Brown / L",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_bark_thermal_women_1_e54cc6eb-c255-4038-816f-7ec9fcfa23bb.jpg?v=1794136976&width=300"
+    },
+    {
+      "id": 51823175598247,
+      "title": "Brown / XL",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_bark_thermal_women_1_e54cc6eb-c255-4038-816f-7ec9fcfa23bb.jpg?v=1794136976&width=300"
+    },
+    {
+      "id": 51823175368871,
+      "title": "Navy / XS",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_navy_thermal_women_2_95e15eee-0d81-45e1-8d86-b4ce120a1750.jpg?v=1794136976&width=300"
+    },
+    {
+      "id": 51823175434407,
+      "title": "Navy / S",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_navy_thermal_women_2_95e15eee-0d81-45e1-8d86-b4ce120a1750.jpg?v=1794136976&width=300"
+    },
+    {
+      "id": 51823175499943,
+      "title": "Navy / M",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_navy_thermal_women_2_95e15eee-0d81-45e1-8d86-b4ce120a1750.jpg?v=1794136976&width=300"
+    },
+    {
+      "id": 51823175565479,
+      "title": "Navy / L",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_navy_thermal_women_2_95e15eee-0d81-45e1-8d86-b4ce120a1750.jpg?v=1794136976&width=300"
+    },
+    {
+      "id": 51823175631015,
+      "title": "Navy / XL",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_navy_thermal_women_2_95e15eee-0d81-45e1-8d86-b4ce120a1750.jpg?v=1794136976&width=300"
+    }
+  ]
+}

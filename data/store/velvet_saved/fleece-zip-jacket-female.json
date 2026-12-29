@@ -1,0 +1,90 @@
+{
+  "handle": "fleece-zip-jacket-female",
+  "title": "Fleece Zip Jacket",
+  "url": "/products/fleece-zip-jacket-female",
+  "image": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933&width=300",
+  "available": false,
+  "single": false,
+  "variants": [
+    {
+      "id": 51823148433575,
+      "title": "Black / XS",
+      "available": false,
+      "price": "$165.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934&width=300"
+    },
+    {
+      "id": 51823148466343,
+      "title": "Black / S",
+      "available": false,
+      "price": "$165.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934&width=300"
+    },
+    {
+      "id": 51823148499111,
+      "title": "Black / M",
+      "available": false,
+      "price": "$165.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934&width=300"
+    },
+    {
+      "id": 51823148531879,
+      "title": "Black / L",
+      "available": false,
+      "price": "$165.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934&width=300"
+    },
+    {
+      "id": 51823148564647,
+      "title": "Black / XL",
+      "available": false,
+      "price": "$165.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_women_1_e63b63e6-4742-4953-8a4e-2f0b8e120b74.jpg?v=1794136934&width=300"
+    },
+    {
+      "id": 51826591334567,
+      "title": "Dark / XS",
+      "available": false,
+      "price": "$165.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933&width=300"
+    },
+    {
+      "id": 51826591367335,
+      "title": "Dark / S",
+      "available": false,
+      "price": "$165.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933&width=300"
+    },
+    {
+      "id": 51826591400103,
+      "title": "Dark / M",
+      "available": false,
+      "price": "$165.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933&width=300"
+    },
+    {
+      "id": 51826591432871,
+      "title": "Dark / L",
+      "available": false,
+      "price": "$165.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933&width=300"
+    },
+    {
+      "id": 51826591465639,
+      "title": "Dark / XL",
+      "available": false,
+      "price": "$165.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_women_1_34af040f-848b-42fb-8ac1-479c65396d6c.jpg?v=1794136933&width=300"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "handle": "sapa-knit-half-zip-female",
+  "title": "Sapa Half Zip Knit",
+  "url": "/products/sapa-knit-half-zip-female",
+  "image": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_women_1_842a524e-9b08-45db-af6f-d2f5f20a01f5.jpg?v=1794136928&width=300",
+  "available": false,
+  "single": false,
+  "variants": [
+    {
+      "id": 51823147548839,
+      "title": "Beige / XS",
+      "available": false,
+      "price": "$195.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_women_1_842a524e-9b08-45db-af6f-d2f5f20a01f5.jpg?v=1794136928&width=300"
+    },
+    {
+      "id": 51826622005415,
+      "title": "Beige / S",
+      "available": false,
+      "price": "$195.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_women_1_842a524e-9b08-45db-af6f-d2f5f20a01f5.jpg?v=1794136928&width=300"
+    },
+    {
+      "id": 51826622038183,
+      "title": "Beige / M",
+      "available": false,
+      "price": "$195.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_women_1_842a524e-9b08-45db-af6f-d2f5f20a01f5.jpg?v=1794136928&width=300"
+    },
+    {
+      "id": 51826622070951,
+      "title": "Beige / L",
+      "available": false,
+      "price": "$195.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_women_1_842a524e-9b08-45db-af6f-d2f5f20a01f5.jpg?v=1794136928&width=300"
+    },
+    {
+      "id": 51826622103719,
+      "title": "Dark / XS",
+      "available": false,
+      "price": "$195.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_women_2_429f378e-03ec-4961-bf07-ace30635ae79.jpg?v=1794136928&width=300"
+    },
+    {
+      "id": 51826622136487,
+      "title": "Dark / S",
+      "available": false,
+      "price": "$195.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_women_2_429f378e-03ec-4961-bf07-ace30635ae79.jpg?v=1794136928&width=300"
+    },
+    {
+      "id": 51826622169255,
+      "title": "Dark / M",
+      "available": false,
+      "price": "$195.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_women_2_429f378e-03ec-4961-bf07-ace30635ae79.jpg?v=1794136928&width=300"
+    },
+    {
+      "id": 51826622202023,
+      "title": "Dark / L",
+      "available": false,
+      "price": "$195.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_women_2_429f378e-03ec-4961-bf07-ace30635ae79.jpg?v=1794136928&width=300"
+    }
+  ]
+}

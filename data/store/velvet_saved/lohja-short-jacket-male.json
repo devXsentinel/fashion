@@ -1,0 +1,106 @@
+{
+  "handle": "lohja-short-jacket-male",
+  "title": "Lohja Short Insulated Jacket",
+  "url": "/products/lohja-short-jacket-male",
+  "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_sage_thermal_men_1_9cbe5b93-21e2-4a4c-bcba-9269683870bc.jpg?v=1794136906&width=300",
+  "available": false,
+  "single": false,
+  "variants": [
+    {
+      "id": 51823143616679,
+      "title": "Black / XS",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_black_thermal_men_1_94cf3939-ed76-458e-8b9e-658cbc6d0b66.jpg?v=1794136907&width=300"
+    },
+    {
+      "id": 51823143649447,
+      "title": "Black / S",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_black_thermal_men_1_94cf3939-ed76-458e-8b9e-658cbc6d0b66.jpg?v=1794136907&width=300"
+    },
+    {
+      "id": 51823143682215,
+      "title": "Black / M",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_black_thermal_men_1_94cf3939-ed76-458e-8b9e-658cbc6d0b66.jpg?v=1794136907&width=300"
+    },
+    {
+      "id": 51823143714983,
+      "title": "Black / L",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_black_thermal_men_1_94cf3939-ed76-458e-8b9e-658cbc6d0b66.jpg?v=1794136907&width=300"
+    },
+    {
+      "id": 51823143747751,
+      "title": "Black / XL",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_black_thermal_men_1_94cf3939-ed76-458e-8b9e-658cbc6d0b66.jpg?v=1794136907&width=300"
+    },
+    {
+      "id": 51823143780519,
+      "title": "Black / XXL",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_black_thermal_men_1_94cf3939-ed76-458e-8b9e-658cbc6d0b66.jpg?v=1794136907&width=300"
+    },
+    {
+      "id": 51826671583399,
+      "title": "Tiffany / XS",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_sage_thermal_men_1_9cbe5b93-21e2-4a4c-bcba-9269683870bc.jpg?v=1794136906&width=300"
+    },
+    {
+      "id": 51826671616167,
+      "title": "Tiffany / S",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_sage_thermal_men_1_9cbe5b93-21e2-4a4c-bcba-9269683870bc.jpg?v=1794136906&width=300"
+    },
+    {
+      "id": 51826671648935,
+      "title": "Tiffany / M",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_sage_thermal_men_1_9cbe5b93-21e2-4a4c-bcba-9269683870bc.jpg?v=1794136906&width=300"
+    },
+    {
+      "id": 51826671681703,
+      "title": "Tiffany / L",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_sage_thermal_men_1_9cbe5b93-21e2-4a4c-bcba-9269683870bc.jpg?v=1794136906&width=300"
+    },
+    {
+      "id": 51826671714471,
+      "title": "Tiffany / XL",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_sage_thermal_men_1_9cbe5b93-21e2-4a4c-bcba-9269683870bc.jpg?v=1794136906&width=300"
+    },
+    {
+      "id": 51826671747239,
+      "title": "Tiffany / XXL",
+      "available": false,
+      "price": "$250.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_short_insulated_jacket_w3t1_sage_thermal_men_1_9cbe5b93-21e2-4a4c-bcba-9269683870bc.jpg?v=1794136906&width=300"
+    }
+  ]
+}

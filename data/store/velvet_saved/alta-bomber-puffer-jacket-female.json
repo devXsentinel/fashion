@@ -1,0 +1,130 @@
+{
+  "handle": "alta-bomber-puffer-jacket-female",
+  "title": "Alta Bomber Puffer Jacket",
+  "url": "/products/alta-bomber-puffer-jacket-female",
+  "image": "/cdn/shop/files/rains_alta_bomber_puffer_jacket_w3t3_black_satin_thermal_women_1_f2eb5714-07ae-450a-b783-1c60c9f8ee31.jpg?v=1794136937&width=300",
+  "available": false,
+  "single": false,
+  "variants": [
+    {
+      "id": 51823149416615,
+      "title": "Black / XS",
+      "available": false,
+      "price": "$450.00",
+      "compare": null,
+      "image": null
+    },
+    {
+      "id": 51823149449383,
+      "title": "Black / S",
+      "available": false,
+      "price": "$450.00",
+      "compare": null,
+      "image": null
+    },
+    {
+      "id": 51823149482151,
+      "title": "Black / M",
+      "available": false,
+      "price": "$450.00",
+      "compare": null,
+      "image": null
+    },
+    {
+      "id": 51823149514919,
+      "title": "Black / L",
+      "available": false,
+      "price": "$450.00",
+      "compare": null,
+      "image": null
+    },
+    {
+      "id": 51823149547687,
+      "title": "Black / XL",
+      "available": false,
+      "price": "$450.00",
+      "compare": null,
+      "image": null
+    },
+    {
+      "id": 51826583339175,
+      "title": "Beige / XS",
+      "available": false,
+      "price": "$450.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_alta_bomber_puffer_jacket_w3t3_cinder_thermal_women_1_58acae6d-9789-4b90-b705-dc0fbdb78d27.jpg?v=1794136938&width=300"
+    },
+    {
+      "id": 51826583371943,
+      "title": "Beige / S",
+      "available": false,
+      "price": "$450.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_alta_bomber_puffer_jacket_w3t3_cinder_thermal_women_1_58acae6d-9789-4b90-b705-dc0fbdb78d27.jpg?v=1794136938&width=300"
+    },
+    {
+      "id": 51826583404711,
+      "title": "Beige / M",
+      "available": false,
+      "price": "$450.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_alta_bomber_puffer_jacket_w3t3_cinder_thermal_women_1_58acae6d-9789-4b90-b705-dc0fbdb78d27.jpg?v=1794136938&width=300"
+    },
+    {
+      "id": 51826583437479,
+      "title": "Beige / L",
+      "available": false,
+      "price": "$450.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_alta_bomber_puffer_jacket_w3t3_cinder_thermal_women_1_58acae6d-9789-4b90-b705-dc0fbdb78d27.jpg?v=1794136938&width=300"
+    },
+    {
+      "id": 51826583470247,
+      "title": "Beige / XL",
+      "available": false,
+      "price": "$450.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_alta_bomber_puffer_jacket_w3t3_cinder_thermal_women_1_58acae6d-9789-4b90-b705-dc0fbdb78d27.jpg?v=1794136938&width=300"
+    },
+    {
+      "id": 51826583503015,
+      "title": "Green / XS",
+      "available": false,
+      "price": "$450.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_alta_bomber_puffer_jacket_w3t3_green_satin_thermal_women_1_d51a1dde-b5e4-44a3-a5b6-c497960fa771.jpg?v=1794136938&width=300"
+    },
+    {
+      "id": 51826583535783,
+      "title": "Green / S",
+      "available": false,
+      "price": "$450.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_alta_bomber_puffer_jacket_w3t3_green_satin_thermal_women_1_d51a1dde-b5e4-44a3-a5b6-c497960fa771.jpg?v=1794136938&width=300"
+    },
+    {
+      "id": 51826583568551,
+      "title": "Green / M",
+      "available": false,
+      "price": "$450.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_alta_bomber_puffer_jacket_w3t3_green_satin_thermal_women_1_d51a1dde-b5e4-44a3-a5b6-c497960fa771.jpg?v=1794136938&width=300"
+    },
+    {
+      "id": 51826583601319,
+      "title": "Green / L",
+      "available": false,
+      "price": "$450.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_alta_bomber_puffer_jacket_w3t3_green_satin_thermal_women_1_d51a1dde-b5e4-44a3-a5b6-c497960fa771.jpg?v=1794136938&width=300"
+    },
+    {
+      "id": 51826583634087,
+      "title": "Green / XL",
+      "available": false,
+      "price": "$450.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_alta_bomber_puffer_jacket_w3t3_green_satin_thermal_women_1_d51a1dde-b5e4-44a3-a5b6-c497960fa771.jpg?v=1794136938&width=300"
+    }
+  ]
+}

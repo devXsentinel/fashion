@@ -1,0 +1,90 @@
+{
+  "handle": "pocket-rain-pants-wide-male",
+  "title": "Pocket Rain Pants Wide",
+  "url": "/products/pocket-rain-pants-wide-male",
+  "image": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954&width=300",
+  "available": false,
+  "single": false,
+  "variants": [
+    {
+      "id": 51823151743143,
+      "title": "Brown / XS",
+      "available": false,
+      "price": "$150.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954&width=300"
+    },
+    {
+      "id": 51823151775911,
+      "title": "Brown / S",
+      "available": false,
+      "price": "$150.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954&width=300"
+    },
+    {
+      "id": 51823151808679,
+      "title": "Brown / M",
+      "available": false,
+      "price": "$150.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954&width=300"
+    },
+    {
+      "id": 51823151841447,
+      "title": "Brown / L",
+      "available": false,
+      "price": "$150.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954&width=300"
+    },
+    {
+      "id": 51823151874215,
+      "title": "Brown / XL",
+      "available": false,
+      "price": "$150.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_cinder_rainwear_men_1_a8911544-d277-407d-b6b2-01b246999ed3.jpg?v=1794136954&width=300"
+    },
+    {
+      "id": 51826559811751,
+      "title": "Black / XS",
+      "available": false,
+      "price": "$150.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955&width=300"
+    },
+    {
+      "id": 51826559844519,
+      "title": "Black / S",
+      "available": false,
+      "price": "$150.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955&width=300"
+    },
+    {
+      "id": 51826559877287,
+      "title": "Black / M",
+      "available": false,
+      "price": "$150.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955&width=300"
+    },
+    {
+      "id": 51826559910055,
+      "title": "Black / L",
+      "available": false,
+      "price": "$150.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955&width=300"
+    },
+    {
+      "id": 51826559942823,
+      "title": "Black / XL",
+      "available": false,
+      "price": "$150.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_pocket_rain_pants_wide_w3_black_rainwear_men_4_0d326c20-6f2f-4015-a3e3-95e931799ae4.jpg?v=1794136955&width=300"
+    }
+  ]
+}

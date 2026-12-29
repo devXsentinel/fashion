@@ -1,0 +1,90 @@
+{
+  "handle": "sapa-knit-half-zip-male",
+  "title": "Sapa Half Zip Knit",
+  "url": "/products/sapa-knit-half-zip-male",
+  "image": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927&width=300",
+  "available": false,
+  "single": false,
+  "variants": [
+    {
+      "id": 51823147384999,
+      "title": "Beige / XS",
+      "available": false,
+      "price": "$195.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926&width=300"
+    },
+    {
+      "id": 51823147417767,
+      "title": "Beige / S",
+      "available": false,
+      "price": "$195.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926&width=300"
+    },
+    {
+      "id": 51823147450535,
+      "title": "Beige / M",
+      "available": false,
+      "price": "$195.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926&width=300"
+    },
+    {
+      "id": 51823147483303,
+      "title": "Beige / L",
+      "available": false,
+      "price": "$195.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926&width=300"
+    },
+    {
+      "id": 51823147516071,
+      "title": "Beige / XL",
+      "available": false,
+      "price": "$195.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sapa_knit_half_zip_vintage_white_black_everyday_rtw_men_1_3be980ba-c1e4-432b-9c6d-ca10ea15aa75.jpg?v=1794136926&width=300"
+    },
+    {
+      "id": 51826627543207,
+      "title": "Black / XS",
+      "available": false,
+      "price": "$195.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927&width=300"
+    },
+    {
+      "id": 51826627575975,
+      "title": "Black / S",
+      "available": false,
+      "price": "$195.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927&width=300"
+    },
+    {
+      "id": 51826627608743,
+      "title": "Black / M",
+      "available": false,
+      "price": "$195.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927&width=300"
+    },
+    {
+      "id": 51826627641511,
+      "title": "Black / L",
+      "available": false,
+      "price": "$195.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927&width=300"
+    },
+    {
+      "id": 51826627674279,
+      "title": "Black / XL",
+      "available": false,
+      "price": "$195.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_sapa_knit_half_zip_dark_grey_black_everyday_rtw_men_1_8271851c-c95f-42b9-a722-9bbf4af1364f.jpg?v=1794136927&width=300"
+    }
+  ]
+}

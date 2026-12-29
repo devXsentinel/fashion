@@ -1,0 +1,84 @@
+{
+  "collections": [
+    {
+      "id": 375332602023,
+      "title": "Accessories",
+      "handle": "accessories",
+      "description": null,
+      "published_at": "2026-11-02T07:14:33-05:00",
+      "updated_at": "2026-11-02T08:46:38-05:00",
+      "image": null,
+      "products_count": 0
+    },
+    {
+      "id": 375472586919,
+      "title": "Bottom",
+      "handle": "bottom",
+      "description": null,
+      "published_at": "2026-11-04T01:55:35-05:00",
+      "updated_at": "2026-11-09T01:12:53-05:00",
+      "image": null,
+      "products_count": 2
+    },
+    {
+      "id": 375332634791,
+      "title": "Featured",
+      "handle": "featured",
+      "description": null,
+      "published_at": "2026-11-02T07:14:49-05:00",
+      "updated_at": "2026-11-14T04:47:57-05:00",
+      "image": {
+        "id": 1630953406631,
+        "created_at": "2026-11-14T04:47:56-05:00",
+        "src": "/cdn/s/files/1/0705/8155/1271/collections/Leap_Across_the_Volcanic_Ridge.webp?v=1794649677",
+        "alt": ""
+      },
+      "products_count": 16
+    },
+    {
+      "id": 375417864359,
+      "title": "Men",
+      "handle": "men",
+      "description": null,
+      "published_at": "2026-11-03T02:03:15-05:00",
+      "updated_at": "2026-11-14T04:48:38-05:00",
+      "image": {
+        "id": 1630953472167,
+        "created_at": "2026-11-14T04:48:38-05:00",
+        "src": "/cdn/s/files/1/0705/8155/1271/collections/Monochrome_Snowboard_Editorial_Pose.webp?v=1794649718",
+        "alt": ""
+      },
+      "products_count": 6
+    },
+    {
+      "id": 375417897127,
+      "title": "Tops",
+      "handle": "tops",
+      "description": null,
+      "published_at": "2026-11-03T02:03:25-05:00",
+      "updated_at": "2026-11-14T04:48:26-05:00",
+      "image": {
+        "id": 1630953439399,
+        "created_at": "2026-11-14T04:48:26-05:00",
+        "src": "/cdn/s/files/1/0705/8155/1271/collections/Minimalist_Winter_Editorial_on_Volcanic_Rock.webp?v=1794649706",
+        "alt": ""
+      },
+      "products_count": 14
+    },
+    {
+      "id": 375914528935,
+      "title": "Women",
+      "handle": "women",
+      "description": null,
+      "published_at": "2026-11-09T00:49:31-05:00",
+      "updated_at": "2026-11-14T04:48:48-05:00",
+      "image": {
+        "id": 1630953504935,
+        "created_at": "2026-11-14T04:48:48-05:00",
+        "src": "/cdn/s/files/1/0705/8155/1271/collections/Minimalist_Winter_Editorial_on_Volcanic_Rock_3893d018-9903-47d3-8598-cca5e4cf4e21.webp?v=1794649728",
+        "alt": ""
+      },
+      "products_count": 10
+    }
+  ]
+}

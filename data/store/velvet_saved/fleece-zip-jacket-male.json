@@ -1,0 +1,90 @@
+{
+  "handle": "fleece-zip-jacket-male",
+  "title": "Fleece Zip Jacket",
+  "url": "/products/fleece-zip-jacket-male",
+  "image": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_men_1_a3dc86bf-58f9-400e-89be-2b3a0787bcc5.jpg?v=1794136932&width=300",
+  "available": false,
+  "single": false,
+  "variants": [
+    {
+      "id": 51823148105895,
+      "title": "Black / XS",
+      "available": false,
+      "price": "$165.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_men_1_573e2268-ebe5-4d73-ad71-bd50771cc0ed.jpg?v=1794136932&width=300"
+    },
+    {
+      "id": 51823148138663,
+      "title": "Black / S",
+      "available": false,
+      "price": "$165.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_men_1_573e2268-ebe5-4d73-ad71-bd50771cc0ed.jpg?v=1794136932&width=300"
+    },
+    {
+      "id": 51823148171431,
+      "title": "Black / M",
+      "available": false,
+      "price": "$165.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_men_1_573e2268-ebe5-4d73-ad71-bd50771cc0ed.jpg?v=1794136932&width=300"
+    },
+    {
+      "id": 51823148204199,
+      "title": "Black / L",
+      "available": false,
+      "price": "$165.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_men_1_573e2268-ebe5-4d73-ad71-bd50771cc0ed.jpg?v=1794136932&width=300"
+    },
+    {
+      "id": 51823148236967,
+      "title": "Black / XL",
+      "available": false,
+      "price": "$165.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_fleece_zip_jacket_black_everyday_rtw_men_1_573e2268-ebe5-4d73-ad71-bd50771cc0ed.jpg?v=1794136932&width=300"
+    },
+    {
+      "id": 51823148269735,
+      "title": "Dark / XS",
+      "available": false,
+      "price": "$165.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_men_1_a3dc86bf-58f9-400e-89be-2b3a0787bcc5.jpg?v=1794136932&width=300"
+    },
+    {
+      "id": 51823148302503,
+      "title": "Dark / S",
+      "available": false,
+      "price": "$165.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_men_1_a3dc86bf-58f9-400e-89be-2b3a0787bcc5.jpg?v=1794136932&width=300"
+    },
+    {
+      "id": 51823148335271,
+      "title": "Dark / M",
+      "available": false,
+      "price": "$165.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_men_1_a3dc86bf-58f9-400e-89be-2b3a0787bcc5.jpg?v=1794136932&width=300"
+    },
+    {
+      "id": 51823148368039,
+      "title": "Dark / L",
+      "available": false,
+      "price": "$165.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_men_1_a3dc86bf-58f9-400e-89be-2b3a0787bcc5.jpg?v=1794136932&width=300"
+    },
+    {
+      "id": 51823148400807,
+      "title": "Dark / XL",
+      "available": false,
+      "price": "$165.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_fleece_zip_jacket_bark_everyday_rtw_men_1_a3dc86bf-58f9-400e-89be-2b3a0787bcc5.jpg?v=1794136932&width=300"
+    }
+  ]
+}

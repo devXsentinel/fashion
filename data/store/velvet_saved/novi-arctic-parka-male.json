@@ -1,0 +1,50 @@
+{
+  "handle": "novi-arctic-parka-male",
+  "title": "Novi Long Parka",
+  "url": "/products/novi-arctic-parka-male",
+  "image": "/cdn/shop/files/rains_novi_long_parka_w3t3_black_thermal_men_1_8a442b73-4773-419b-9dd9-75dbc89346c6.jpg?v=1794136912&width=300",
+  "available": false,
+  "single": false,
+  "variants": [
+    {
+      "id": 51823144337575,
+      "title": "Black / XS",
+      "available": false,
+      "price": "$625.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_novi_long_parka_w3t3_black_thermal_men_1_8a442b73-4773-419b-9dd9-75dbc89346c6.jpg?v=1794136912&width=300"
+    },
+    {
+      "id": 51823144370343,
+      "title": "Black / S",
+      "available": false,
+      "price": "$625.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_novi_long_parka_w3t3_black_thermal_men_1_8a442b73-4773-419b-9dd9-75dbc89346c6.jpg?v=1794136912&width=300"
+    },
+    {
+      "id": 51823144403111,
+      "title": "Black / M",
+      "available": false,
+      "price": "$625.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_novi_long_parka_w3t3_black_thermal_men_1_8a442b73-4773-419b-9dd9-75dbc89346c6.jpg?v=1794136912&width=300"
+    },
+    {
+      "id": 51823144435879,
+      "title": "Black / L",
+      "available": false,
+      "price": "$625.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_novi_long_parka_w3t3_black_thermal_men_1_8a442b73-4773-419b-9dd9-75dbc89346c6.jpg?v=1794136912&width=300"
+    },
+    {
+      "id": 51823144468647,
+      "title": "Black / XL",
+      "available": false,
+      "price": "$625.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_novi_long_parka_w3t3_black_thermal_men_1_8a442b73-4773-419b-9dd9-75dbc89346c6.jpg?v=1794136912&width=300"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "handle": "lohja-insulated-bomber-jacket-male",
+  "title": "Lohja Insulated Bomber Jacket",
+  "url": "/products/lohja-insulated-bomber-jacket-male",
+  "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_bark_thermal_men_1_fd3e2ba0-4cdb-4396-9406-5c9018d39d5a.jpg?v=1794136974&width=300",
+  "available": false,
+  "single": false,
+  "variants": [
+    {
+      "id": 51823153938599,
+      "title": "Black / XS",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_black_thermal_men_1_748ca119-96c7-4720-b44c-523cd63fb845.jpg?v=1794136974&width=300"
+    },
+    {
+      "id": 51823153971367,
+      "title": "Black / S",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_black_thermal_men_1_748ca119-96c7-4720-b44c-523cd63fb845.jpg?v=1794136974&width=300"
+    },
+    {
+      "id": 51823154004135,
+      "title": "Black / M",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_black_thermal_men_1_748ca119-96c7-4720-b44c-523cd63fb845.jpg?v=1794136974&width=300"
+    },
+    {
+      "id": 51823154036903,
+      "title": "Black / L",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_black_thermal_men_1_748ca119-96c7-4720-b44c-523cd63fb845.jpg?v=1794136974&width=300"
+    },
+    {
+      "id": 51823154069671,
+      "title": "Black / XL",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_black_thermal_men_1_748ca119-96c7-4720-b44c-523cd63fb845.jpg?v=1794136974&width=300"
+    },
+    {
+      "id": 51823194112167,
+      "title": "coffee / XS",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_bark_thermal_men_1_fd3e2ba0-4cdb-4396-9406-5c9018d39d5a.jpg?v=1794136974&width=300"
+    },
+    {
+      "id": 51823194144935,
+      "title": "coffee / S",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_bark_thermal_men_1_fd3e2ba0-4cdb-4396-9406-5c9018d39d5a.jpg?v=1794136974&width=300"
+    },
+    {
+      "id": 51823194177703,
+      "title": "coffee / M",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_bark_thermal_men_1_fd3e2ba0-4cdb-4396-9406-5c9018d39d5a.jpg?v=1794136974&width=300"
+    },
+    {
+      "id": 51823194210471,
+      "title": "coffee / L",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_bark_thermal_men_1_fd3e2ba0-4cdb-4396-9406-5c9018d39d5a.jpg?v=1794136974&width=300"
+    },
+    {
+      "id": 51823194243239,
+      "title": "coffee / XL",
+      "available": false,
+      "price": "$265.00",
+      "compare": null,
+      "image": "/cdn/shop/files/rains_lohja_insulated_bomber_jacket_w3t1_bark_thermal_men_1_fd3e2ba0-4cdb-4396-9406-5c9018d39d5a.jpg?v=1794136974&width=300"
+    }
+  ]
+}
